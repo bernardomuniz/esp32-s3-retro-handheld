@@ -1,0 +1,5 @@
+flowchart LR
+    SD[(microSD card<br/>games)] -- SPI3 --> MCU
+    BTN[9 buttons<br/>D-pad, A, B, Start,<br/>Select, Menu] -- GPIO, pull-up --> MCU
+    MCU[ESP32-S3<br/>Retro-Go firmware] -- SPI2 @ 40 MHz --> LCD[ILI9341 TFT<br/>320×240]
+    MCU -- I²S --> AMP[Audio DAC / amplifier] --> SPK((Speaker))

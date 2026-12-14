@@ -24,13 +24,9 @@ A handheld retro game console built around the **ESP32-S3**. It has a 320×240 S
 
 ## Block diagram
 
-```mermaid
-flowchart LR
-    SD[(microSD card<br/>games)] -- SPI3 --> MCU
-    BTN[9 buttons<br/>D-pad, A, B, Start,<br/>Select, Menu] -- GPIO, pull-up --> MCU
-    MCU[ESP32-S3<br/>Retro-Go firmware] -- SPI2 @ 40 MHz --> LCD[ILI9341 TFT<br/>320×240]
-    MCU -- I²S --> AMP[Audio DAC / amplifier] --> SPK((Speaker))
-```
+<p align="center"><img src="docs/block-diagram.png" alt="Block diagram of the handheld" width="760"></p>
+
+<sub>Diagram source: <a href="docs/block-diagram.mmd"><code>docs/block-diagram.mmd</code></a> (Mermaid)</sub>
 
 ## Pin map
 
