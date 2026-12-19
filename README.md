@@ -1,10 +1,5 @@
 # ESP32-S3 Retro Handheld
 
-![ESP32-S3](https://img.shields.io/badge/ESP32--S3-ESP--IDF-E7352C?logo=espressif&logoColor=white)
-![SPI](https://img.shields.io/badge/Bus-SPI%20%7C%20I2S-blue)
-![3D printing](https://img.shields.io/badge/Enclosure-3D%20printed-orange)
-
-
 A handheld retro game console built around the **ESP32-S3**. It has a 320×240 SPI display, a microSD card for games, a custom button board, I²S audio and a 3D-printed enclosure. It runs [Retro-Go](https://github.com/ducalex/retro-go), an open-source multi-system emulator firmware, ported here to a custom hardware target.
 
 *Integrator Project II, Telecommunications Engineering, IFSC São José. Team: Bernardo Souza Muniz and Ygor Vinícius Martins.*
