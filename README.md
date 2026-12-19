@@ -2,8 +2,6 @@
 
 A handheld retro game console built around the **ESP32-S3**. It has a 320×240 SPI display, a microSD card for games, a custom button board, I²S audio and a 3D-printed enclosure. It runs [Retro-Go](https://github.com/ducalex/retro-go), an open-source multi-system emulator firmware, ported here to a custom hardware target.
 
-*Developed by Bernardo Souza Muniz and Ygor Vinícius Martins.*
-
 <p align="center">
   <img src="docs/media/demo.gif" alt="Console running an NES game" height="340">
   &nbsp;&nbsp;
@@ -89,7 +87,3 @@ The full demo video is at [`docs/media/demo.mp4`](docs/media/demo.mp4).
 ## License
 
 Original work in this repository (documentation, test sketches and 3D models) is released under the [MIT License](LICENSE). Retro-Go is licensed under GPL-2.0, and the firmware image is built from the [Retro-Go](https://github.com/ducalex/retro-go) 1.46 sources. No game files are distributed.
-
----
-
-Bernardo Muniz · Telecommunications Engineering student · IFSC São José, Brazil
